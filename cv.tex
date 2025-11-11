@@ -45,7 +45,7 @@
 % \colorlet{accent_body}{AccentBody}
 
 % this is my favourite but change it as you like
-\setcolorscheme{eerieblack_eggplant}
+\setcolorscheme{raisinblack_midnightgreen}
 \setlength\multicolsep{0pt}
 % Change the bullets for itemize and rating marker
 % for \cvskill if you want to
@@ -60,7 +60,7 @@
 \familyname{Dwivedi}
 
 \begin{document}
-\tagline{Software Developer}
+\tagline{Software Engineer}
 \personalinfo{%
   % Not all of these are required!
   % You can add your own with \printinfo{symbol}{detail}
@@ -75,27 +75,58 @@
   \graduation{B.Tech (CSE)}
 }
 
-\bio{4 years of experience solving engineering problems. 1+ years of experience writing Go code in production. 3+ years of experience writing JavaScript code. Deft at reverse engineering. Adept at writing testable, modular and simple code.}
+\bio{8+ years of experience solving engineering problems. 5+ years of experience writing Go code in production. Deft at reverse engineering. Adept at writing testable, modular and simple code.}
 
 \makecvheader
 
 \cvsection{Experience}
 
-\cvexperience{Software Engineer}{Accedo.tv}{Jan 2021 - Present}{New Delhi, DL, India}{Golang, JavaScript, React, WebOS, Tizen, Android, React-Native, Redux, NodeJS}
+\cvexperience{Senior Backend Engineer}{Lowe's India}{Mar 2024 - Present}{Bengaluru, KA, India}{Backend, Golang, PostgreSQL, Kafka, OpenTelemetry, Grafana, Loci (CI/CD)}
+\begin{itemize}
+   \item Working on Emdium, Lowe’s in-house enterprise device management platform built to replace VMware Workspace One for managing Zebra handhelds, kiosks, and printers across retail stores.
+  \item Designed and implemented backend APIs and event-driven workflows (Kafka), integrating third-party systems such as Google AMAPI, Sectigo, and ServiceNow for device management and automation.
+  \item Developed and optimized PostgreSQL queries and schemas using sqlc, QTEs, and indexing.
+  \item Implemented telemetry and observability using OpenTelemetry with Grafana dashboards and Prometheus metrics.   
+  \item Managed deployment and release processes via Lowe’s internal CI/CD tool Loci, maintaining image versions in Artifactory and deploying to on-prem servers with Vault-managed secrets.
+  % Scripts built using a JS file from S3 with JSON config fetched from DB. 
+  \item Proposed and implemented improved enrollment and certificate reissue flows, including a prompt-based enrollment solution to resolve ServiceNow data dependency issues and an instruction retry mechanism for device-command reliability. 
+  % \item Added kafka events based jobs to fix issue with unresolved payment statuses, persisted same in DB for communication correct status with failure reason to merchants. 
+  \item Supported rollout from Stage 1 (LDC Store) to Stage 2 (15+ devices across 2 stores (Troutman and Charlotte), with APIs optimized to handle 1 M+ device logins/day as the platform scales toward Stage 3 (500+ devices). 
+  \item Lead and mentored junior developers through code reviews, design guidance, and promoting idiomatic and maintainable Go practices. 
+  % \item Fixed various critical bugs and issues such as 
+\end{itemize}
+
+\cvexperience{Software Engineer}{Simpl (One Sigma Technologies)}{Nov 2021 - Aug 2023}{Bengaluru, KA, India}{Backend, Golang, Fintech, AWS, Ruby}
+\begin{itemize}
+   \item Worked on both Pay-In-3 and Pay-Later backend services at Simpl.
+  \item Helped develop Shopify integration with Pay-In-3 by creating a gateway service. Added support for transaction status webhooks in Pay-In-3 for async communication with merchants.
+  \item Led integration of Simpl-Checkout (Shopify One-Click Checkout Solution) with Pay-In-3 (session creation, onboarding, payment initialization).
+  \item Scoped and wrote Tech-Spec, and added integration for Pre-Eligibility checks support for Pay-In-3 (Eligibility is pre-calculated before transaction initiation, based on Rule-Engine calls and available credit limits).   
+  \item Added support for storing and building custom JS Scripts for Simpl's Shopify widgets (JS from S3 + JSON config in DB). 
+  % Scripts built using a JS file from S3 with JSON config fetched from DB. 
+  \item Percentage based Feature-Flag rollout for features such as PAN and DOB fields, revamped-UI redirection, and merchant whitelisting. 
+  % \item Added kafka events based jobs to fix issue with unresolved payment statuses, persisted same in DB for communication correct status with failure reason to merchants. 
+  \item Added Instrumentation and Monitoring with New Relic and AWS CloudWatch for Pay-In-3 services. 
+  \item Added support for checkout events for third party Shopify marketing apps such as Contlo, Interakt and MoEngage. 
+  \item Worked on adding new events (stored in RedShift) at various points in transaction for Data Analytics. 
+  % \item Fixed various critical bugs and issues such as 
+\end{itemize}
+
+\cvexperience{Software Engineer}{Accedo.tv}{Jan 2021 - Oct 2021}{New Delhi, DL, India}{Golang, JavaScript, React, WebOS, Tizen, Android, React-Native, Redux, NodeJS}
 \begin{itemize}
   \item Worked on OTT platforms such as Discovery+ India and Accedo One.
-  \item Worked on Discovery+ India application for Web, LG WebOS and Samsung Tizen TV's.  
+  % \item Worked on Discovery+ India application for Web, LG WebOS and Samsung Tizen TV's.  
   \item Implemented various features such as Parental Lock, Watchlists, Favourites and Kids Section on Discovery+ India app (Custom React based framework for Web hosted TV applications).
   \item Added features such as Custom Subtitles, and Multi-Audio switching support in Discovery+ player (based on Shaka and HLS players)
-  \item Ported Accedo VDK app to LG WebOS, Samsung Tizen and Android TV. 
+  % \item Ported Accedo VDK app to LG WebOS, Samsung Tizen and Android TV. 
 \end{itemize}
 
 \cvexperience{Full Stack Developer}{Codalien Technologies Pvt. Ltd.}{Feb 2019 -- Dec 2020}{New Delhi, DL, India}{Golang, JavaScript, ReactJS, NodeJS, Express, React Native, Redux, VueJS, MongoDB, GraphQL}
 \begin{itemize}
   % \item Worked on various web and mobile applications powered by latest frontend technologies.
 %   \item Developed both frontend (web and mobile) applications as well as backend services powered by latest web technologies and frameworks.
-  \item Developed a core back-end component in Go that powers \href{https://play.google.com/store/apps/details?id=com.travx.app}{TravX's} dashboard for thousands of customers and agents. Implemented features such as a thin log library, role-based system to control user's access to endpoints, state management feature to save user's onboarding progress.  
-  \item Written a module in Go to generate PDF vouchers for \href{https://play.google.com/store/apps/details?id=com.travx.app}{TravX}.
+  % \item Developed a core back-end component in Go that powers \href{https://play.google.com/store/apps/details?id=com.travx.app}{TravX's} dashboard for thousands of customers and agents. Implemented features such as a thin log library, role-based system to control user's access to endpoints, state management feature to save user's onboarding progress.  
+  % \item Written a module in Go to generate PDF vouchers for \href{https://play.google.com/store/apps/details?id=com.travx.app}{TravX}.
   \item Modelled and assisted designing of database structures for projects such as \href{https://play.google.com/store/apps/details?id=com.travx.app}{TravX} (MongoDB), \href{https://prox.io/}{Proximity.io} (Firestore). Overcame various design challenges such as implementing DB support for custom vouchers (for \href{https://play.google.com/store/apps/details?id=com.travx.app}{TravX}) with support for subitems and dynamic field types. 
 %   \item Maintained a unified codebase for multiplatform applications such as \href{https://toyfull-app.web.app/}{Toyfull} (ReactJS, Cordova), \href{https://drata.com/}{Drata} (VueJS, ElectronJS) and \href{https://play.google.com/store/apps/details?id=com.travx.app}{TravX} (VueJS, Cordova).
   \item Created various dynamic components with reusability in mind (such as a reusable Table Group with support for server-side pagination, filtering and sorting) for data/info centric applications such as \href{https://www.perspectico.com/}{Perspectico.AI} (ReactJS) and \href{https://www.1upvision.com/}{1UPVision VMS} (ReactJS)
@@ -106,12 +137,12 @@
 %   \item Worked closely with the UI designers to implement custom designs according to various client's requirements.
   \item Developed and integrated various REST API and GraphQL services in both backend and frontend side.
   \item Worked with services such as Twilio, Cloudinary, Stripe, Auth0, Firebase, S3, Google APIs etc. to implement features such at video/text chat (\href{https://prox.io/}{Proximity.io}), image/data storage (\href{https://play.google.com/store/apps/details?id=com.evermee}{Evermee}, \href{https://www.credbo.com/}{Credbo}), payment integration, calendar implementation, location services and authentication.  
-  \item Assisted and lead development of admin panels and content management systems powered by KeystoneJS (Node, MongoDB, GraphQL, React).
+  % \item Assisted and lead development of admin panels and content management systems powered by KeystoneJS (Node, MongoDB, GraphQL, React).
 \end{itemize}
 
 \divider
 
-\cvexperience{Software Engineer}{DataGrokr Analytics Pvt. Ltd.}{Jun 2017 - Dec 2018}{Bengaluru, KA, India}{Python, Angular, AWS, CloudFormation, EC2, S3, Lambda, DynamoDB, Linux}
+\cvexperience{DevOps Engineer}{DataGrokr Analytics Pvt. Ltd.}{Jun 2017 - Dec 2018}{Bengaluru, KA, India}{Python, Angular, AWS, CloudFormation, EC2, S3, Lambda, DynamoDB, Linux}
 \begin{itemize}
   % \item Worked independently as well as assisted senior developers in various coding and testing functions. 
   \item Worked on several DevOps technologies including AWS Cloud Services (EC2, S3, Route 53, CloudFormation, API Gateway, Lambda, DynamoDB etc.), Python, Shell scripting and Chef. 
@@ -173,13 +204,13 @@
 \medskip
 \divider
 
-\cvsection{Interests}
-\begin{multicols}{4} % adjust cols as needed
-  \cvlistitem{Instruments}{Guitar, Piano}
-  \cvlistitem{Music}{Linkin Park, Radiohead, Coldplay, The Strokes}
-  \cvlistitem{Game Development}{Golang + Ebiten}
-  \cvlistitem{Video Games}{CS:GO, Valorant, Biohazard}
-\end{multicols}
+% \cvsection{Interests}
+% \begin{multicols}{4} % adjust cols as needed
+%   \cvlistitem{Instruments}{Guitar, Piano}
+%   \cvlistitem{Music}{Linkin Park, Radiohead, Coldplay, The Strokes}
+%   \cvlistitem{Game Development}{Golang + Ebiten}
+%   \cvlistitem{Video Games}{CS:GO, Valorant, Biohazard}
+% \end{multicols}
 
 % try to keep it on one page only !
 \end{document}
